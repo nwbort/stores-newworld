@@ -3,8 +3,8 @@
   "name": "New World Hastings",
   "banner": "MNW",
   "address": "400 Heretaunga Street East, Hastings, 4122",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.644715,
   "longitude": 176.847154,
   "openingHours": [

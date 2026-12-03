@@ -3,8 +3,8 @@
   "name": "New World Prestons",
   "banner": "MNW",
   "address": "420 Marshland Road, Marshland, Christchurch, 8083",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.4749,
   "longitude": 172.6621,
   "openingHours": [

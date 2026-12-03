@@ -3,8 +3,8 @@
   "name": "New World Hillcrest",
   "banner": "MNW",
   "address": "280 Cambridge Road, Hillcrest, Hamilton, 3216",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.801952,
   "longitude": 175.322549,
   "openingHours": [

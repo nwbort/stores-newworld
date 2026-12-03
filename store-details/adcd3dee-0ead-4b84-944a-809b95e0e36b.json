@@ -3,8 +3,8 @@
   "name": "New World Southmall",
   "banner": "MNW",
   "address": "187 Great South Road, Manurewa, Auckland, 2102",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.02246,
   "longitude": 174.89719,
   "openingHours": [

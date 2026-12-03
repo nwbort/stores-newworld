@@ -3,8 +3,8 @@
   "name": "New World New Plymouth",
   "banner": "MNW",
   "address": "78 Courtenay Street, New Plymouth, 4310",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.05782,
   "longitude": 174.07774,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Wairoa",
   "banner": "MNW",
   "address": "51 Queen Street, Wairoa, 4108",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.033806,
   "longitude": 177.418651,
   "openingHours": [

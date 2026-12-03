@@ -3,8 +3,8 @@
   "name": "New World Stoke",
   "banner": "MNW",
   "address": "107 Neale Avenue, Stoke, Nelson, 7011",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.3127,
   "longitude": 173.2327,
   "openingHours": [

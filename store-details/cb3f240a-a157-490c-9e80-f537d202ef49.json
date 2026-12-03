@@ -3,8 +3,8 @@
   "name": "New World Howick",
   "banner": "MNW",
   "address": "77 Union Road, Howick, Auckland, 2014",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.903857,
   "longitude": 174.925067,
   "openingHours": [

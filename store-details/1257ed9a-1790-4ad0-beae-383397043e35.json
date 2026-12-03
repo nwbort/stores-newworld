@@ -3,8 +3,8 @@
   "name": "New World Carterton",
   "banner": "MNW",
   "address": "60 High Street South, -, Carterton, 5713",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.026035,
   "longitude": 175.526349,
   "openingHours": [

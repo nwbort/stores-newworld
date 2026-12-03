@@ -3,8 +3,8 @@
   "name": "New World Hobsonville",
   "banner": "MNW",
   "address": "120 Hobsonville Road, Hobsonville, Auckland, 0618",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.79915,
   "longitude": 174.64505,
   "openingHours": [

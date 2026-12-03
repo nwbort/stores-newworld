@@ -3,8 +3,8 @@
   "name": "New World Motueka",
   "banner": "MNW",
   "address": "271 High Street, Motueka, Motueka, 7120",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.1146,
   "longitude": 173.0124,
   "openingHours": [

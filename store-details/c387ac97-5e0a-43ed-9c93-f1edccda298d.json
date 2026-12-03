@@ -3,8 +3,8 @@
   "name": "New World Botany",
   "banner": "MNW",
   "address": "588 Chapel Road, East Tamaki, Auckland, 2013",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.933874,
   "longitude": 174.911485,
   "openingHours": [

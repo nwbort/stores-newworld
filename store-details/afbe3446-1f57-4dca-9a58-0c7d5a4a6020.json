@@ -3,8 +3,8 @@
   "name": "New World Greymouth",
   "banner": "MNW",
   "address": "Cnr High & Marlborough Streets, Greymouth, Greymouth, 7805",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -42.4617,
   "longitude": 171.1961,
   "openingHours": [

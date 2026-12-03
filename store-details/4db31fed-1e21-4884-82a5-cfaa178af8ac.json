@@ -3,8 +3,8 @@
   "name": "New World Cambridge",
   "banner": "MNW",
   "address": "14 Anzac Street, Cambridge, 3434",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.893425,
   "longitude": 175.472202,
   "openingHours": [

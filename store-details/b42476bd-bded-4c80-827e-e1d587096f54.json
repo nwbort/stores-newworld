@@ -3,8 +3,8 @@
   "name": "New World Ngaruawahia",
   "banner": "MNW",
   "address": "7 Galileo Street, Ngaruawahia, 3720",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.667256,
   "longitude": 175.150107,
   "openingHours": [

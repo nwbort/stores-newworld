@@ -3,8 +3,8 @@
   "name": "New World Mosgiel",
   "banner": "MNW",
   "address": "10 Hartstonge Avenue, Mosgiel, Mosgiel, 9024",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.8725,
   "longitude": 170.3493,
   "openingHours": [

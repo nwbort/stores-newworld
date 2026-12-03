@@ -3,8 +3,8 @@
   "name": "New World Kaiapoi",
   "banner": "MNW",
   "address": "52 Charles Street, Kaiapoi, Kaiapoi, 7630",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.3823,
   "longitude": 172.6596,
   "openingHours": [

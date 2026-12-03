@@ -3,8 +3,8 @@
   "name": "New World Havelock North",
   "banner": "MNW",
   "address": "34 Havelock Road, Havelock North, 4130",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.668128,
   "longitude": 176.875873,
   "openingHours": [

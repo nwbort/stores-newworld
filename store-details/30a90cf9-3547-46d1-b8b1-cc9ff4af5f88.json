@@ -3,8 +3,8 @@
   "name": "New World Ashburton",
   "banner": "MNW",
   "address": "75 Moore Street, Ashburton, 7700",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.9039,
   "longitude": 171.7439,
   "openingHours": [

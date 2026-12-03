@@ -3,8 +3,8 @@
   "name": "New World Point Chevalier",
   "banner": "MNW",
   "address": "1132 Great North Road, Point Chevalier, Auckland, 1022",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.8699276,
   "longitude": 174.7126578,
   "openingHours": [

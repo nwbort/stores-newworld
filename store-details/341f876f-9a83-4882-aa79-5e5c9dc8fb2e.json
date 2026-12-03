@@ -3,8 +3,8 @@
   "name": "New World Wanaka",
   "banner": "MNW",
   "address": "20 Dunmore Street, W\u0101naka, W\u0101naka, 9305",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -44.6963,
   "longitude": 169.135,
   "openingHours": [

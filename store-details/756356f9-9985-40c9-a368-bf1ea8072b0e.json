@@ -3,8 +3,8 @@
   "name": "New World Blenheim",
   "banner": "MNW",
   "address": "4 Freswick Street, Blenheim, Blenheim, 7201",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.5141,
   "longitude": 173.9613,
   "openingHours": [

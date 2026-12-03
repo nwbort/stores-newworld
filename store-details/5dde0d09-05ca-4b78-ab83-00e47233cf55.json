@@ -3,8 +3,8 @@
   "name": "New World Otaki",
   "banner": "MNW",
   "address": "155-163 Main Highway, Otaki, 5512",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.763486,
   "longitude": 175.153556,
   "openingHours": [

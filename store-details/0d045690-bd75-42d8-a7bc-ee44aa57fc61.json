@@ -3,8 +3,8 @@
   "name": "New World Waiuku",
   "banner": "MNW",
   "address": "25-49 Bowen Street, Waiuku, 2123",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.249975,
   "longitude": 174.727925,
   "openingHours": [

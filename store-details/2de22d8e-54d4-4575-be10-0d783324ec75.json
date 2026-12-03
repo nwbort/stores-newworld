@@ -3,8 +3,8 @@
   "name": "New World Hokitika",
   "banner": "MNW",
   "address": "116 Revell Street, Hokitika, Hokitika, 7810",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -42.7161,
   "longitude": 170.9638,
   "openingHours": [

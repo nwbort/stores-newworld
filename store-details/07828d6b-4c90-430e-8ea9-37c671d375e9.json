@@ -3,8 +3,8 @@
   "name": "New World Rototuna",
   "banner": "MNW",
   "address": "Cnr Thomas & Horsham Downs Rds, Hamilton, 3210",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.728271,
   "longitude": 175.273985,
   "openingHours": [

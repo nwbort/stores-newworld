@@ -3,8 +3,8 @@
   "name": "New World Churton Park",
   "banner": "MNW",
   "address": "69 Lakewood Avenue, Churton Park, Wellington, 6037",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.203041,
   "longitude": 174.807839,
   "openingHours": [

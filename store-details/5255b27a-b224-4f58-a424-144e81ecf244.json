@@ -3,8 +3,8 @@
   "name": "New World Miramar",
   "banner": "MNW",
   "address": "48 Miramar Avenue, Miramar, WELLINGTON, 6022",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.315835,
   "longitude": 174.814635,
   "openingHours": [

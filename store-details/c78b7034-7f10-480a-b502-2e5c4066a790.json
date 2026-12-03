@@ -3,8 +3,8 @@
   "name": "New World Levin",
   "banner": "MNW",
   "address": "21 Bath Street, Levin, 5510",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.623065,
   "longitude": 175.282791,
   "openingHours": [

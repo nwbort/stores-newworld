@@ -3,8 +3,8 @@
   "name": "New World Metro Shore City",
   "banner": "MNW",
   "address": "52-56 Anzac Street, Takapuna, Auckland, 0622",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.78756,
   "longitude": 174.77005,
   "openingHours": [

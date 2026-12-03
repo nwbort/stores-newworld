@@ -3,8 +3,8 @@
   "name": "New World New Lynn",
   "banner": "MNW",
   "address": "2-6 Crown Lynn Place, New Lynn, Auckland, 0600",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.910865,
   "longitude": 174.685569,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Wigram",
   "banner": "MNW",
   "address": "51 Skyhawk Road, Wigram, Christchurch, 8042",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5532267333,
   "longitude": 172.5580681167,
   "openingHours": [

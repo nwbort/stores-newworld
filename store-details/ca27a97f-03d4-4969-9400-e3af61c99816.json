@@ -3,8 +3,8 @@
   "name": "New World Gore",
   "banner": "MNW",
   "address": "2 Irk Street, Gore, Gore, 9710",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -46.0993,
   "longitude": 168.9427,
   "openingHours": [

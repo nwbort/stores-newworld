@@ -3,8 +3,8 @@
   "name": "New World Stanmore (Christchurch)",
   "banner": "MNW",
   "address": "288 Stanmore Road, Richmond, Christchurch, 8013",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5203,
   "longitude": 172.6568,
   "openingHours": [

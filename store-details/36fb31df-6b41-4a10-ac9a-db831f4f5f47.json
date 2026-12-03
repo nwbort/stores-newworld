@@ -3,8 +3,8 @@
   "name": "New World Te Rapa",
   "banner": "MNW",
   "address": "751 Te Rapa Road, Te Rapa, Hamilton, 3200",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.753024,
   "longitude": 175.239998,
   "openingHours": [

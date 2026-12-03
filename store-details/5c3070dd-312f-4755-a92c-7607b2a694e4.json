@@ -3,8 +3,8 @@
   "name": "New World Winton",
   "banner": "MNW",
   "address": "293 Great North Road, Winton, Winton, 9720",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -46.1417,
   "longitude": 168.3256,
   "openingHours": [

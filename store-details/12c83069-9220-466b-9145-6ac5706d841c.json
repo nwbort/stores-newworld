@@ -3,8 +3,8 @@
   "name": "New World Timaru",
   "banner": "MNW",
   "address": "145 Wai-Iti Road, Highfield, Timaru, 7910",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -44.389894977891,
   "longitude": 171.22618470502,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Masterton",
   "banner": "MNW",
   "address": "11 Bruce Street, Masterton, 5810",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.948688,
   "longitude": 175.665517,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Merrilands",
   "banner": "MNW",
   "address": "200 Mangorei Road, Merrilands, New Plymouth, 4312",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.06659,
   "longitude": 174.102988,
   "openingHours": [

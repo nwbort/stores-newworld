@@ -3,8 +3,8 @@
   "name": "New World Taihape",
   "banner": "MNW",
   "address": "112 Hautapu Street, Taihape, 4720",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.67708,
   "longitude": 175.798534,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Waikanae",
   "banner": "MNW",
   "address": "5 Parata Street, Waikanae, 5036",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.874943,
   "longitude": 175.066744,
   "openingHours": [

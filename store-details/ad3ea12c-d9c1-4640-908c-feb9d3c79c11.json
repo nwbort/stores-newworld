@@ -3,8 +3,8 @@
   "name": "New World Inglewood",
   "banner": "MNW",
   "address": "46 Matai Street, Inglewood, 4330",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.158214,
   "longitude": 174.20708,
   "openingHours": [

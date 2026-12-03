@@ -3,8 +3,8 @@
   "name": "New World Nelson City",
   "banner": "MNW",
   "address": "Cnr Vanguard and Gloucester Street, Nelson South, Nelson, 7010",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.2757,
   "longitude": 173.2781,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Onerahi",
   "banner": "MNW",
   "address": "128 Onerahi Road, Whangarei, 0110",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -35.755737,
   "longitude": 174.367937,
   "openingHours": [

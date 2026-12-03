@@ -3,8 +3,8 @@
   "name": "New World Whitby",
   "banner": "MNW",
   "address": "Discovery Drive, Whitby Village Centre, Porirua, 5024",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.117024,
   "longitude": 174.893023,
   "openingHours": [

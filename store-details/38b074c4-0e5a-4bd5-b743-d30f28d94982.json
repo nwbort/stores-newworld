@@ -3,8 +3,8 @@
   "name": "New World Metro Willis St",
   "banner": "MNW",
   "address": "68- 70 Willis Street, Wellington Central, Wellington, 6011",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.287948,
   "longitude": 174.775268,
   "openingHours": [

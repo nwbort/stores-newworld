@@ -3,8 +3,8 @@
   "name": "New World Kapiti",
   "banner": "MNW",
   "address": "159 Kapiti Road, Paraparaumu, 5032",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.905625,
   "longitude": 174.994131,
   "openingHours": [

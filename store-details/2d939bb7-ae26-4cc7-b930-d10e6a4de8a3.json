@@ -3,8 +3,8 @@
   "name": "New World Te Atatu",
   "banner": "MNW",
   "address": "575 Te Atat\u016b Road, Te Atat\u016b Peninsula, Auckland, 0610",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.842741,
   "longitude": 174.6518703,
   "openingHours": [

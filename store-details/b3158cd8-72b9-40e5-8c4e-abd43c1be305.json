@@ -3,8 +3,8 @@
   "name": "New World Bishopdale",
   "banner": "MNW",
   "address": "41 Bishopdale Court, Bishopdale, Christchurch, 8053",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -43.4885,
   "longitude": 172.5872,
   "openingHours": [

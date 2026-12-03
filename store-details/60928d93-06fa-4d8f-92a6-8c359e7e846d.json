@@ -3,8 +3,8 @@
   "name": "New World Metro Queen St",
   "banner": "MNW",
   "address": "125 Queen Street, Auckland Central, Auckland, 1010",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.846405,
   "longitude": 174.765935,
   "openingHours": [

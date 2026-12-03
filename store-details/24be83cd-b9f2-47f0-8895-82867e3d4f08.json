@@ -3,8 +3,8 @@
   "name": "New World Whanganui",
   "banner": "MNW",
   "address": "374 Victoria Avenue, Whanganui, 4500",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.926194,
   "longitude": 175.041161,
   "openingHours": [

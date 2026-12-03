@@ -3,8 +3,8 @@
   "name": "New World Windsor",
   "banner": "MNW",
   "address": "51 Windsor Street, Windsor, Invercargill, 9810",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -46.3954,
   "longitude": 168.3661,
   "openingHours": [

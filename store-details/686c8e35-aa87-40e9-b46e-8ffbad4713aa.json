@@ -3,8 +3,8 @@
   "name": "New World Kumeu",
   "banner": "MNW",
   "address": "108-110 Main Road, Kumeu, Auckland, 0810",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.774933,
   "longitude": 174.553672,
   "openingHours": [

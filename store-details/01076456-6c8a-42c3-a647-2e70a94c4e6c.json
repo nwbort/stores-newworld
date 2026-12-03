@@ -3,8 +3,8 @@
   "name": "New World Morrinsville",
   "banner": "MNW",
   "address": "89 Thames Street, Morrinsville, 3300",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.659507,
   "longitude": 175.522299,
   "openingHours": [

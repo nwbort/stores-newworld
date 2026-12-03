@@ -3,8 +3,8 @@
   "name": "New World Northwood",
   "banner": "MNW",
   "address": "2 Mounter Avenue, Northwood, Christchurch, 8051",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.4596,
   "longitude": 172.6225,
   "openingHours": [

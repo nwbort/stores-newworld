@@ -3,8 +3,8 @@
   "name": "New World Gardens",
   "banner": "MNW",
   "address": "6 North Road, North East Valley, Dunedin, 9010",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.8549,
   "longitude": 170.5197,
   "openingHours": [

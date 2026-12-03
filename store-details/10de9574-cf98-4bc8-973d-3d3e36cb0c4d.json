@@ -3,8 +3,8 @@
   "name": "New World Waitaki",
   "banner": "MNW",
   "address": "402 Thames Highway, Oamaru North, Oamaru, 9400",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -45.0766,
   "longitude": 170.9849,
   "openingHours": [

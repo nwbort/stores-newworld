@@ -3,8 +3,8 @@
   "name": "New World Pukekohe",
   "banner": "MNW",
   "address": "17 Paerata Road, Pukekohe, Auckland, 2120",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.18988,
   "longitude": 174.90306,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Feilding",
   "banner": "MNW",
   "address": "42 Aorangi Street, Feilding, 4702",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.228015,
   "longitude": 175.569532,
   "openingHours": [

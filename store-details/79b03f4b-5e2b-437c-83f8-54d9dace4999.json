@@ -3,8 +3,8 @@
   "name": "New World Turangi",
   "banner": "MNW",
   "address": "19 Ohuanga Street, Turangi, 3334",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.991014,
   "longitude": 175.809118,
   "openingHours": [

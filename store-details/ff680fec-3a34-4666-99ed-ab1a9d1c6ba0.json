@@ -3,8 +3,8 @@
   "name": "New World Newtown",
   "banner": "MNW",
   "address": "195 Riddiford Street, Wellington, 6021",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.314466,
   "longitude": 174.780574,
   "openingHours": [

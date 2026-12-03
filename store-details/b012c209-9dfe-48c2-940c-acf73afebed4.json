@@ -3,8 +3,8 @@
   "name": "New World Warkworth",
   "banner": "MNW",
   "address": "6 Percy Street, Warkworth, 0910",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.398709,
   "longitude": 174.666795,
   "openingHours": [

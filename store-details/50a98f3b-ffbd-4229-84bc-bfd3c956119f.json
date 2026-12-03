@@ -3,8 +3,8 @@
   "name": "New World Centre City",
   "banner": "MNW",
   "address": "133 Great King Street, Dunedin Central, Dunedin, 9016",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.8713,
   "longitude": 170.5083,
   "openingHours": [

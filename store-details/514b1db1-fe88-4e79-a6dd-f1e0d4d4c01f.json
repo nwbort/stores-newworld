@@ -3,8 +3,8 @@
   "name": "New World Te Kuiti",
   "banner": "MNW",
   "address": "39-51 Rora Street, Te Kuiti, 3910",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.331839,
   "longitude": 175.16319,
   "openingHours": [

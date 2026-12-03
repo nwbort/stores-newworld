@@ -3,8 +3,8 @@
   "name": "New World St Martins",
   "banner": "MNW",
   "address": "92 Wilsons Road, Saint Martins, Christchurch, 8023",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5578,
   "longitude": 172.6548,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Paremata",
   "banner": "MNW",
   "address": "93-97 Mana Esplanade, Paremata, Porirua, 5026",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.0944,
   "longitude": 174.868615,
   "openingHours": [

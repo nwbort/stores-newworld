@@ -3,8 +3,8 @@
   "name": "New World The Sands",
   "banner": "MNW",
   "address": "255 The Boulevard, Papamoa East, Tauranga, 3118",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.7273,
   "longitude": 176.3464,
   "openingHours": [

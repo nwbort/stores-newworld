@@ -3,8 +3,8 @@
   "name": "New World Ohakune",
   "banner": "MNW",
   "address": "12 Goldfinch Street, Ohakune, 4625",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.41772,
   "longitude": 175.39904,
   "openingHours": [

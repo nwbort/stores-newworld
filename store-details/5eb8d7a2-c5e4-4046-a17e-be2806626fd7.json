@@ -3,8 +3,8 @@
   "name": "New World Te Kauwhata",
   "banner": "MNW",
   "address": "6-8 Main Road, Te Kauwhata, 3710",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.404219,
   "longitude": 175.143247,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Oamaru",
   "banner": "MNW",
   "address": "72 Wansbeck Street, Oamaru, Oamaru, 9400",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.102,
   "longitude": 170.9548,
   "openingHours": [

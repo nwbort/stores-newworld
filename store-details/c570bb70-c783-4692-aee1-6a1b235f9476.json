@@ -3,8 +3,8 @@
   "name": "New World Papatoetoe",
   "banner": "MNW",
   "address": "65 St Georges Street, Papatoetoe, Auckland, 2025",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.9802,
   "longitude": 174.853287,
   "openingHours": [

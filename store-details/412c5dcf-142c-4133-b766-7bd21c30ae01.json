@@ -3,8 +3,8 @@
   "name": "New World Whitianga",
   "banner": "MNW",
   "address": "1 Joan Gaskell Drive, Whitianga, 3510",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.834308,
   "longitude": 175.699435,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Long Bay",
   "banner": "MNW",
   "address": "55B Glenvar Ridge Road, Long Bay, Auckland, 0630",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.684964,
   "longitude": 174.73973,
   "openingHours": [

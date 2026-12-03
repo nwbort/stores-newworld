@@ -3,8 +3,8 @@
   "name": "New World Onekawa",
   "banner": "MNW",
   "address": "34 Maadi Road, Onekawa, Napier, 4110",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.508662,
   "longitude": 176.887458,
   "openingHours": [

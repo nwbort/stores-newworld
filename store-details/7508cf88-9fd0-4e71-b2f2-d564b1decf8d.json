@@ -3,8 +3,8 @@
   "name": "New World Whangaparaoa",
   "banner": "MNW",
   "address": "580 Whangaparaoa Road, Stanmore Bay, Whangaparaoa, 0932",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.628789,
   "longitude": 174.732596,
   "openingHours": [

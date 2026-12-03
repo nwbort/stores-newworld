@@ -3,8 +3,8 @@
   "name": "New World Broadway",
   "banner": "MNW",
   "address": "Broadway Avenue, Palmerston North, 4414",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.348551,
   "longitude": 175.623806,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Mt Roskill",
   "banner": "MNW",
   "address": "53 May Road, Mt Roskill, Auckland, 1041",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.908622,
   "longitude": 174.734362,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Pahiatua",
   "banner": "MNW",
   "address": "101 Main Street, Pahiatua, 4910",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.452412,
   "longitude": 175.841836,
   "openingHours": [

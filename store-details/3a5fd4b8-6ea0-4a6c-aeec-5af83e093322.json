@@ -3,8 +3,8 @@
   "name": "New World Thorndon",
   "banner": "MNW",
   "address": "150 Molesworth Street, Thorndon, Wellington, 6011",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.274006,
   "longitude": 174.778067,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Durham Street",
   "banner": "MNW",
   "address": "175 Durham Street South, Christchurch Central, Christchurch, 8011",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5388269667,
   "longitude": 172.6332807333,
   "openingHours": [

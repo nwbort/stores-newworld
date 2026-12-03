@@ -3,8 +3,8 @@
   "name": "New World Opotiki",
   "banner": "MNW",
   "address": "19 Bridge Street, Opotiki, 3122",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.011812,
   "longitude": 177.275962,
   "openingHours": [

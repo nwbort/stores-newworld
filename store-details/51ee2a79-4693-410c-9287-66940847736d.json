@@ -3,8 +3,8 @@
   "name": "New World Newmarket",
   "banner": "MNW",
   "address": "42 Nuffield Street, Newmarket, Auckland, 1023",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.872037,
   "longitude": 174.777922,
   "openingHours": [

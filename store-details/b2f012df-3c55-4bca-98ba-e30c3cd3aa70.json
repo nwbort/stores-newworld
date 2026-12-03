@@ -3,8 +3,8 @@
   "name": "New World Waipukurau",
   "banner": "MNW",
   "address": "27 Russell Street, Waipukurau, 4200",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.99467,
   "longitude": 176.55584,
   "openingHours": [

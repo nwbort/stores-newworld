@@ -3,8 +3,8 @@
   "name": "New World Green Bay",
   "banner": "MNW",
   "address": "64 Godley Road, Green Bay, Auckland, 0604",
-  "clickAndCollect": false,
   "delivery": true,
+  "clickAndCollect": false,
   "latitude": -36.93074,
   "longitude": 174.679184,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Marton",
   "banner": "MNW",
   "address": "427 Wellington Road, Marton, 4710",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.07666,
   "longitude": 175.379646,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Brookfield",
   "banner": "MNW",
   "address": "89 Bellevue Road, Otumoetai, Tauranga, 3110",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.688946,
   "longitude": 176.1347,
   "openingHours": [

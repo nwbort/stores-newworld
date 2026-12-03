@@ -3,8 +3,8 @@
   "name": "New World Elles Road",
   "banner": "MNW",
   "address": "244 Elles Road, Strathern, Invercargill, 9812",
-  "clickAndCollect": true,
   "delivery": false,
+  "clickAndCollect": true,
   "latitude": -46.4269544,
   "longitude": 168.36167166667,
   "openingHours": [

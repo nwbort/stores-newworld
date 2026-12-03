@@ -3,8 +3,8 @@
   "name": "New World Halswell",
   "banner": "MNW",
   "address": "346 Halswell Road, Halswell, Christchurch, 8025",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5806,
   "longitude": 172.566,
   "openingHours": [

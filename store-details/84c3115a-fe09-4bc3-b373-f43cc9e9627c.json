@@ -3,8 +3,8 @@
   "name": "New World Rolleston",
   "banner": "MNW",
   "address": "92 Rolleston Drive, Rolleston, Rolleston, 7614",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5968,
   "longitude": 172.3825,
   "openingHours": [

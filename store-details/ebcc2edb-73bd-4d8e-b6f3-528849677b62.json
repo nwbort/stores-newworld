@@ -3,8 +3,8 @@
   "name": "New World Foxton",
   "banner": "MNW",
   "address": "Cnr Main and Whyte Streets, FOXTON, 4814",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.472517,
   "longitude": 175.281707,
   "openingHours": [

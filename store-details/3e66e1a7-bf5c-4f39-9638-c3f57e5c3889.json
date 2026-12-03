@@ -3,8 +3,8 @@
   "name": "New World Gate Pa",
   "banner": "MNW",
   "address": "948 Cameron Road, Gate Pa, Tauranga, 3112",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.713787,
   "longitude": 176.142697,
   "openingHours": [

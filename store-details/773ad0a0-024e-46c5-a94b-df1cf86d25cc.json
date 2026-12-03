@@ -3,8 +3,8 @@
   "name": "New World Albany",
   "banner": "MNW",
   "address": "219 Don McKinnon Drive, Albany, Auckland, 0632",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.728207,
   "longitude": 174.710519,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Matamata",
   "banner": "MNW",
   "address": "45 Waharoa East Road, Matamata, 3400",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.803437,
   "longitude": 175.769835,
   "openingHours": [

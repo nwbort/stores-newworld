@@ -3,8 +3,8 @@
   "name": "New World Rangiora",
   "banner": "MNW",
   "address": "10 Good Street, Rangiora, Rangiora, 7400",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.302554280866,
   "longitude": 172.594487955856,
   "openingHours": [

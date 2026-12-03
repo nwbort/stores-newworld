@@ -3,8 +3,8 @@
   "name": "New World Mangawhai",
   "banner": "MNW",
   "address": "83 Molesworth Drive, Mangawhai, 0505",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.11221097,
   "longitude": 174.5737203,
   "openingHours": [

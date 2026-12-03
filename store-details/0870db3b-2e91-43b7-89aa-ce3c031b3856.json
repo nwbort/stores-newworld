@@ -3,8 +3,8 @@
   "name": "New World Greenmeadows",
   "banner": "MNW",
   "address": "9 Gloucester Street, Greenmeadows, Napier, 4112",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.525324,
   "longitude": 176.862409,
   "openingHours": [

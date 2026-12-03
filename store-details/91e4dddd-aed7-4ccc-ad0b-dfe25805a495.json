@@ -3,8 +3,8 @@
   "name": "New World Remuera",
   "banner": "MNW",
   "address": "10 Clonbern Road, Remuera, Auckland, 1050",
-  "clickAndCollect": false,
   "delivery": true,
+  "clickAndCollect": false,
   "latitude": -36.88171,
   "longitude": 174.79751,
   "openingHours": [

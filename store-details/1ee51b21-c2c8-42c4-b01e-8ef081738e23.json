@@ -3,8 +3,8 @@
   "name": "New World Newlands",
   "banner": "MNW",
   "address": "Cnr Bracken and Newlands Road, Newlands, Wellington, 6037",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.223472,
   "longitude": 174.823202,
   "openingHours": [

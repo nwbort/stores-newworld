@@ -3,8 +3,8 @@
   "name": "New World Devonport",
   "banner": "MNW",
   "address": "35 Bartley Terrace, Devonport, Auckland, 0624",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.82951,
   "longitude": 174.796193,
   "openingHours": [

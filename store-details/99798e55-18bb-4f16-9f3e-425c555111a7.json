@@ -3,8 +3,8 @@
   "name": "New World Waitara",
   "banner": "MNW",
   "address": "42 Queen Street, Waitara, 4320",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.000167,
   "longitude": 174.236804,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Stratford",
   "banner": "MNW",
   "address": "124 Regan Street, Stratford, 4332",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -39.337111,
   "longitude": 174.286329,
   "openingHours": [

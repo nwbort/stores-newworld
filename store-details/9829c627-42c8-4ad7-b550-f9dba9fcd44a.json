@@ -3,8 +3,8 @@
   "name": "New World Cromwell",
   "banner": "MNW",
   "address": "2 Murray Terrace, Cromwell, Cromwell, 9310",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.0375,
   "longitude": 169.1943,
   "openingHours": [

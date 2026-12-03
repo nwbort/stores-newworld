@@ -3,8 +3,8 @@
   "name": "New World Pioneer",
   "banner": "MNW",
   "address": "179-197 Main Street, Palmerston North, 4412",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.359638,
   "longitude": 175.600741,
   "openingHours": [

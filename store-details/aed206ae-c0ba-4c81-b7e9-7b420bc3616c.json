@@ -3,8 +3,8 @@
   "name": "New World Dannevirke",
   "banner": "MNW",
   "address": "Denmark Street, Dannevirke, 4930",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.210911,
   "longitude": 176.096788,
   "openingHours": [

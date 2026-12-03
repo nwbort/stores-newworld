@@ -3,8 +3,8 @@
   "name": "New World Lincoln",
   "banner": "MNW",
   "address": "77 Gerald Street, Lincoln, Lincoln, 7608",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.642,
   "longitude": 172.4739,
   "openingHours": [

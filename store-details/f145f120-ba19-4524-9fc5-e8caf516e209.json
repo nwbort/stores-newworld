@@ -3,8 +3,8 @@
   "name": "New World Kawerau",
   "banner": "MNW",
   "address": "Tarawera Court, Kawerau, 3127",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.085853,
   "longitude": 176.700944,
   "openingHours": [

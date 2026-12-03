@@ -3,8 +3,8 @@
   "name": "New World Regent",
   "banner": "MNW",
   "address": "167 Bank Street, Regent, Whangarei, 0112",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -35.716277,
   "longitude": 174.321962,
   "openingHours": [

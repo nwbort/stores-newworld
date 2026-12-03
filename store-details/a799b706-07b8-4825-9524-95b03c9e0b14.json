@@ -3,8 +3,8 @@
   "name": "New World Westend",
   "banner": "MNW",
   "address": "247 Old Taupo Road, Hillcrest, Rotorua, 3015",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.146066,
   "longitude": 176.237248,
   "openingHours": [

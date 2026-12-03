@@ -3,8 +3,8 @@
   "name": "New World Orewa",
   "banner": "MNW",
   "address": "11 Moana Avenue, Orewa, 0931",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.586612,
   "longitude": 174.69366,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Ormiston",
   "banner": "MNW",
   "address": "240 Ormiston Road, Ormiston, Auckland, 2019",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.9647262,
   "longitude": 174.912703,
   "openingHours": [

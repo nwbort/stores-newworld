@@ -3,8 +3,8 @@
   "name": "New World Ravenswood",
   "banner": "MNW",
   "address": "10 Bob Robertson Drive, Woodend, 7691",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.308,
   "longitude": 172.6713,
   "openingHours": [

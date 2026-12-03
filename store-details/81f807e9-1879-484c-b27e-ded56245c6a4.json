@@ -3,8 +3,8 @@
   "name": "New World Fendalton",
   "banner": "MNW",
   "address": "19-23 Memorial Avenue, Fendalton, Christchurch, 8053",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5179,
   "longitude": 172.5883,
   "openingHours": [

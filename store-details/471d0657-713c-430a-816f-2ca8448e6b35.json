@@ -3,8 +3,8 @@
   "name": "New World Aokautere",
   "banner": "MNW",
   "address": "194-200 Ruapehu Drive, Summerhill, Palmerston North, 4410",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -40.387171,
   "longitude": 175.639157,
   "openingHours": [

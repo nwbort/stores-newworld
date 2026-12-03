@@ -3,8 +3,8 @@
   "name": "New World Tokoroa",
   "banner": "MNW",
   "address": "84 Bridge Street, Tokoroa, 3420",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.218917,
   "longitude": 175.867537,
   "openingHours": [

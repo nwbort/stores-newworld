@@ -3,8 +3,8 @@
   "name": "New World Browns Bay",
   "banner": "MNW",
   "address": "2 Inverness Road, Browns Bay, Auckland, 0630",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.715961,
   "longitude": 174.747287,
   "openingHours": [

@@ -3,8 +3,8 @@
   "name": "New World Balclutha",
   "banner": "MNW",
   "address": "9 Lanark Street, Balclutha, 9230",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -46.2381,
   "longitude": 169.7437,
   "openingHours": [

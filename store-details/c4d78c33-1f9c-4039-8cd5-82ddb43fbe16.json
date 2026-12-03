@@ -3,8 +3,8 @@
   "name": "New World Whangamata",
   "banner": "MNW",
   "address": "308 Aickin Road, Whangamata, 3620",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.201793,
   "longitude": 175.867411,
   "openingHours": [

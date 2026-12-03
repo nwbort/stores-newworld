@@ -3,8 +3,8 @@
   "name": "New World Taumarunui",
   "banner": "MNW",
   "address": "10 Hakiaha Street, Taumarunui, 3920",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -38.8829294,
   "longitude": 175.2579086,
   "openingHours": [

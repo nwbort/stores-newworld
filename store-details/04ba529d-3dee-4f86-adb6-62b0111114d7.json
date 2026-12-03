@@ -3,8 +3,8 @@
   "name": "New World Waimate",
   "banner": "MNW",
   "address": "95 Queen Street, Waimate, Waimate, 7924",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -44.7337,
   "longitude": 171.0472,
   "openingHours": [

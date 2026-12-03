@@ -3,8 +3,8 @@
   "name": "New World Westport",
   "banner": "MNW",
   "address": "244 Palmerston St, Nelson, Westport, 7825",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.7575,
   "longitude": 171.5989,
   "openingHours": [

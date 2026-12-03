@@ -3,8 +3,8 @@
   "name": "New World Wellington City",
   "banner": "MNW",
   "address": "279 Wakefield Street, Wellington, 6011",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.292409,
   "longitude": 174.784342,
   "openingHours": [

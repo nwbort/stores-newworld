@@ -3,8 +3,8 @@
   "name": "New World Mount Maunganui",
   "banner": "MNW",
   "address": "Cnr Tweed St & Maunganui Rd, Mount Maunganui, 3116",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.653862,
   "longitude": 176.198938,
   "openingHours": [

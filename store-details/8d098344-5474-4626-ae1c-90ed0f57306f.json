@@ -3,8 +3,8 @@
   "name": "New World Alexandra",
   "banner": "MNW",
   "address": "89 Centennial Avenue, Alexandra, Alexandra, 9320",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.2499,
   "longitude": 169.387,
   "openingHours": [

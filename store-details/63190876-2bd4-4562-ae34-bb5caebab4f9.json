@@ -3,8 +3,8 @@
   "name": "New World Birkenhead",
   "banner": "MNW",
   "address": "180 Mokoia Road, Chatswood, Auckland, 0626",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.811428,
   "longitude": 174.711486,
   "openingHours": [

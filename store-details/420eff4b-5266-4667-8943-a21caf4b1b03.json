@@ -3,8 +3,8 @@
   "name": "New World Khandallah",
   "banner": "MNW",
   "address": "26 Ganges Road, Khandallah, Wellington, 6035",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.247527,
   "longitude": 174.791469,
   "openingHours": [

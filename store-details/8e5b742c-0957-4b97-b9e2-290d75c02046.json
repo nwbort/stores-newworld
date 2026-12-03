@@ -3,8 +3,8 @@
   "name": "New World Kaikoura",
   "banner": "MNW",
   "address": "124 Beach Road, Kaikoura, Kaikoura, 7300",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -42.3877,
   "longitude": 173.6804,
   "openingHours": [

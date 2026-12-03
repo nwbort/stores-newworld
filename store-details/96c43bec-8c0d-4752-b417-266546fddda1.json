@@ -3,8 +3,8 @@
   "name": "New World Whakatane",
   "banner": "MNW",
   "address": "51 Kakahoroa Drive, Whakatane, 3120",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.950929,
   "longitude": 176.993759,
   "openingHours": [

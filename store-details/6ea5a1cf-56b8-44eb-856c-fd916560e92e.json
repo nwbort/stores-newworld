@@ -3,8 +3,8 @@
   "name": "New World Queenstown",
   "banner": "MNW",
   "address": "1/12 Hawthorne Dr, Remarkables Park, Queenstown, 9300",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -45.0258,
   "longitude": 168.7419,
   "openingHours": [

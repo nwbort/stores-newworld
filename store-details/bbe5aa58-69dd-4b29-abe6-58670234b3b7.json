@@ -3,8 +3,8 @@
   "name": "New World Tawa",
   "banner": "MNW",
   "address": "37 Oxford Street, Tawa, Wellington, 5028",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.169962,
   "longitude": 174.82611,
   "openingHours": [

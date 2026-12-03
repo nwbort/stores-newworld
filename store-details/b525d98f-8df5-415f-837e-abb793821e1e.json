@@ -3,8 +3,8 @@
   "name": "New World Stokes Valley",
   "banner": "MNW",
   "address": "14 Oates Street, Stokes Valley, Lower Hutt, 5019",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.174103,
   "longitude": 174.980844,
   "openingHours": [

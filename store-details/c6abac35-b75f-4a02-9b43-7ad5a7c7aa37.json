@@ -3,8 +3,8 @@
   "name": "New World Ilam",
   "banner": "MNW",
   "address": "47C/57C Peer Street, Upper Riccarton, Christchurch, 8041",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5260484333,
   "longitude": 172.5699320333,
   "openingHours": [

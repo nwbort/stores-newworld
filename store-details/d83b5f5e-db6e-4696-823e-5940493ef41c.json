@@ -3,8 +3,8 @@
   "name": "New World Temuka",
   "banner": "MNW",
   "address": "185 King Street, Temuka, Temuka, 7920",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -44.2413,
   "longitude": 171.2763,
   "openingHours": [

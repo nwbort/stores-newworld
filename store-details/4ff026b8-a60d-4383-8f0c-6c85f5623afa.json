@@ -3,8 +3,8 @@
   "name": "New World Milford",
   "banner": "MNW",
   "address": "141 Kitchener Road, Milford, Auckland, 0620",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.772298,
   "longitude": 174.764805,
   "openingHours": [

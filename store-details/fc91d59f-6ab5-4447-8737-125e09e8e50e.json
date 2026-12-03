@@ -3,8 +3,8 @@
   "name": "New World Ferry Road",
   "banner": "MNW",
   "address": "7/11 St Johns Street, Woolston, Christchurch, 8062",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -43.5492,
   "longitude": 172.6842,
   "openingHours": [

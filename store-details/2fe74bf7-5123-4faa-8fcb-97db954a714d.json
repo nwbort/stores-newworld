@@ -3,8 +3,8 @@
   "name": "New World Waihi",
   "banner": "MNW",
   "address": "35 Kenny Street, Waihi, 3610",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.393116,
   "longitude": 175.839644,
   "openingHours": [

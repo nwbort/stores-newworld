@@ -3,8 +3,8 @@
   "name": "New World Kaikohe",
   "banner": "MNW",
   "address": "14 Marino Place, Kaikohe, 0405",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -35.408951,
   "longitude": 173.801012,
   "openingHours": [

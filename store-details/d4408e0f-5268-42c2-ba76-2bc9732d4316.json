@@ -3,8 +3,8 @@
   "name": "New World Island Bay",
   "banner": "MNW",
   "address": "6 Medway Street, Island Bay, Wellington, 6023",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.334534,
   "longitude": 174.772497,
   "openingHours": [

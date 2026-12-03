@@ -3,8 +3,8 @@
   "name": "New World Karori",
   "banner": "MNW",
   "address": "236 Karori Road, Karori, Wellington, 6012",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.284257,
   "longitude": 174.738052,
   "openingHours": [

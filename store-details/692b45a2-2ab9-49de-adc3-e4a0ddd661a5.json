@@ -3,8 +3,8 @@
   "name": "New World Silverstream",
   "banner": "MNW",
   "address": "28 Whitemans Road, Silverstream, Upper Hutt, 5019",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.148436,
   "longitude": 175.012536,
   "openingHours": [

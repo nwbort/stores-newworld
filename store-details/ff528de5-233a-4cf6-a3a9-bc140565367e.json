@@ -3,8 +3,8 @@
   "name": "New World Three Parks",
   "banner": "MNW",
   "address": "83 Sir Tim Wallis Drive, Wanaka, Wanaka, 9305",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -44.6993,
   "longitude": 169.1553,
   "openingHours": [

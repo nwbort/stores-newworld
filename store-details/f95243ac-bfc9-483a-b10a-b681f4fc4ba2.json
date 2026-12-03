@@ -3,8 +3,8 @@
   "name": "New World Te Puke",
   "banner": "MNW",
   "address": "12 Jocelyn Street, Te Puke, 3119",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -37.783124,
   "longitude": 176.328028,
   "openingHours": [

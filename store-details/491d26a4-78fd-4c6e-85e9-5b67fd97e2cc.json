@@ -3,8 +3,8 @@
   "name": "New World Eastridge",
   "banner": "MNW",
   "address": "209 Kepa Road, Mission Bay, Auckland, 1071",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.861179,
   "longitude": 174.82901,
   "openingHours": [

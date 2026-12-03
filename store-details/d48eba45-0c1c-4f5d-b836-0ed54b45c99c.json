@@ -3,8 +3,8 @@
   "name": "New World Kerikeri",
   "banner": "MNW",
   "address": "99 Kerikeri Road, Kerikeri, 0230",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -35.2267,
   "longitude": 173.951368,
   "openingHours": [

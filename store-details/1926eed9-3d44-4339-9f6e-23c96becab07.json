@@ -3,8 +3,8 @@
   "name": "New World Porirua",
   "banner": "MNW",
   "address": "2 Walton Leigh Avenue, Porirua City Centre, Porirua, 5022",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -41.136386,
   "longitude": 174.841919,
   "openingHours": [

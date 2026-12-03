@@ -3,8 +3,8 @@
   "name": "New World Mt Albert",
   "banner": "MNW",
   "address": "1 Alberton Avenue, Mt Albert, Auckland, 1025",
-  "clickAndCollect": false,
   "delivery": true,
+  "clickAndCollect": false,
   "latitude": -36.880146,
   "longitude": 174.72622,
   "openingHours": [

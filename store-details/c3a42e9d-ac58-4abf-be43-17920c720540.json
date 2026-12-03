@@ -3,8 +3,8 @@
   "name": "New World Stonefields",
   "banner": "MNW",
   "address": "100 Lunn Avenue, Mt Wellington, Auckland, 1072",
-  "clickAndCollect": true,
   "delivery": true,
+  "clickAndCollect": true,
   "latitude": -36.890274,
   "longitude": 174.831971,
   "openingHours": [
